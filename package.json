@@ -1,0 +1,22 @@
+{
+  "name": "world-map",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A map of the world highlighting a few locations, with links to Wikipedia articles.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "lint": "eslint . && prettier --check .",
+    "format": "prettier --write . && eslint --fix ."
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "eslint": "10.16.0",
+    "eslint-config-prettier": "10.1.9",
+    "globals": "17.15.0",
+    "prettier": "3.10.2"
+  }
+}
