@@ -36,4 +36,4 @@ Vitest + jsdom for tests, ESLint + Prettier.
 
 - Never commit `.env` or any API key; the key comes only from `VITE_GOOGLE_MAPS_API_KEY`.
 - Keep the look (Bootstrap 3 layout, heading, marker animations); don't upgrade to Bootstrap 4/5.
-- Public repo: no personal data. Default branch is `master`: commit there and push.
+- Public repo: no personal data. Default branch is `main`: commit there and push.
