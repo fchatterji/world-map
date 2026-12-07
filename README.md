@@ -59,8 +59,8 @@ bindings in `index.html`. CI (`.github/workflows/ci.yml`) runs lint, tests and b
 - **Wikipedia**: uses the keyless MediaWiki opensearch API (`origin=*` for CORS). If it fails, the
   info window says the data could not be fetched.
 - **What was broken / changed in the 2026 revival**:
-  - A Google Maps API key was hardcoded in `index.html`; it is removed from the current files but
-    remains in git history and should be revoked.
+  - A Google Maps API key was hardcoded in `index.html`; it was removed from the code, purged from git
+    history and deleted in Google Cloud in 2026.
   - jQuery 1.11 and Knockout 3.4 were vendored in `js/libs/`, and Bootstrap 3.3.7 came from a CDN.
     Now pinned npm packages (Knockout 3.5.3, Bootstrap 3.4.1 CSS only); jQuery and Bootstrap JS
     were dropped because nothing needed them.
